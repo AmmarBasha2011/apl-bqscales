@@ -1,0 +1,20 @@
+{
+  "name": "bqscales",
+  "package": "bqscales",
+  "version": "1.0.0",
+  "title": "مكتبة bqscales للغة APL",
+  "description": "مكتبة bqscales للغة APL. كلمات عربية للغة APL تلف حزمة bqscales.",
+  "entry": "bqscales_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bqscales"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bqscales"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bqscales"
+}
